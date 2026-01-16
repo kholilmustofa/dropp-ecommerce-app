@@ -257,8 +257,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
+**Kholil Mustofa**
+- GitHub: [@kholilmustofa](https://github.com/kholilmustofa)
 
 ## Acknowledgments
 
@@ -270,8 +270,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Contact
 
 For any questions or feedback, please reach out:
-- Email: your.email@example.com
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+- Email: kholilmoestofa954@gmail.com
+- LinkedIn: [Kholil Mustofa](https://www.linkedin.com/in/kholil-mustofa-25b669335/)
 
 ---
 
